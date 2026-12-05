@@ -1,0 +1,1415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="cache-control" content="no-cache, no-store, must-revalidate" />
+<meta http-equiv="pragma" content="no-cache" />
+<meta http-equiv="expires" content="0" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0A0908">
+<title>Vele di Mohar — Hartaaj Music — EPK</title>
+<meta name="description" content="Electronic press kit for &quot;Vele di Mohar&quot; (ਵੇਲੇ ਦੀ ਮੋਹਰ) — a Punjabi Sufi / contemporary folk song by Hartaaj Music about patience, perseverance and the seal of time. Releasing 10 December 2026.">
+<style>
+  @font-face {
+    font-family: 'Lora';
+    src: local('Lora');
+  }
+  :root{
+    --bg:#0A0908;
+    --bg-panel:#131009;
+    --bg-panel-2:#1A1610;
+    --brass:#C0923F;
+    --brass-dim:#8A6B34;
+    --maroon:#7A2230;
+    --parchment:#EEE4D0;
+    --muted:#9C9384;
+    --muted-2:#6E665A;
+    --rule: rgba(192,146,63,0.28);
+    --rule-soft: rgba(238,228,208,0.09);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html,body{background:var(--bg); color:var(--parchment);}
+  body{
+    font-family:'Lora', 'Bitstream Charter', Georgia, serif;
+    font-size:16px;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  .sans{ font-family:'Poppins','Carlito',Arial,sans-serif; }
+  .gurmukhi{ font-family:'Noto Sans Gurmukhi','FreeSans','FreeSerif',sans-serif; }
+
+  .wrap{ max-width:920px; margin:0 auto; padding:0 64px; }
+  section{ position:relative; }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    height:1180px;
+    width:100%;
+    overflow:hidden;
+    display:flex;
+    align-items:flex-end;
+    background:#000;
+  }
+  .hero img{
+    position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
+    object-position: 50% 18%;
+    filter: saturate(0.92) contrast(1.03);
+    opacity:0.86;
+  }
+  .hero::before{
+    content:"";
+    position:absolute; inset:0;
+    background: linear-gradient(180deg, rgba(8,7,6,0.15) 0%, rgba(8,7,6,0.35) 38%, rgba(8,7,6,0.94) 88%, #0A0908 100%);
+  }
+  .hero::after{
+    content:"";
+    position:absolute; inset:0;
+    background: radial-gradient(ellipse at 50% 100%, rgba(122,34,48,0.28), transparent 60%);
+    mix-blend-mode: screen;
+  }
+  .hero-content{
+    position:relative; z-index:2;
+    width:100%;
+    padding: 0 64px 76px;
+  }
+  .hero-eyebrow{
+    font-family:'Poppins',sans-serif;
+    font-size:12.5px;
+    letter-spacing:0.16em;
+    color:var(--brass);
+    margin-bottom:22px;
+    display:flex;
+    align-items:center;
+    gap:14px;
+  }
+  .hero-eyebrow .dash{ width:34px; height:1px; background:var(--brass); display:inline-block; }
+  .hero-title-pa{
+    font-size:76px;
+    line-height:1.08;
+    font-weight:600;
+    color:var(--parchment);
+    margin-bottom:6px;
+  }
+  .hero-title-en{
+    font-family:'Poppins',sans-serif;
+    font-size:22px;
+    font-weight:300;
+    letter-spacing:0.12em;
+    color:var(--muted);
+    text-transform:uppercase;
+    margin-bottom:34px;
+  }
+  .hero-tagline{
+    max-width:560px;
+    font-style:italic;
+    font-size:21px;
+    line-height:1.5;
+    color:#D9CDB2;
+    border-left:2px solid var(--brass-dim);
+    padding-left:22px;
+  }
+  .hero-meta{
+    margin-top:46px;
+    display:flex;
+    gap:28px;
+    font-family:'Poppins',sans-serif;
+    font-size:12.5px;
+    letter-spacing:0.06em;
+    color:var(--muted);
+  }
+  .hero-meta span{ color:var(--brass); }
+
+  /* ---------- RELEASE BANNER ---------- */
+  .release-banner{
+    max-width:560px; margin:40px auto 0; padding:22px 28px; text-align:center;
+    border:1px solid var(--rule); background:rgba(192,146,63,0.045);
+  }
+  .release-banner .rb-k{ font-family:'Poppins',sans-serif; font-size:11.5px; letter-spacing:0.18em; text-transform:uppercase; color:var(--brass); margin-bottom:8px; }
+  .release-banner .rb-d{ font-family:'Poppins',sans-serif; font-size:22px; font-weight:500; color:var(--parchment); letter-spacing:0.02em; }
+  .release-banner .rb-s{ font-size:13.5px; color:var(--muted); font-style:italic; margin-top:6px; max-width:none; margin-bottom:0; }
+
+  /* ---------- GENERAL SECTION SPACING ---------- */
+  .section{ padding:96px 0; }
+  .section-tight{ padding:64px 0; }
+  .rule{ height:1px; background:var(--rule); border:none; }
+  .divider{ width:100%; margin:0 auto; }
+
+  h2.head{
+    font-family:'Poppins',sans-serif;
+    font-weight:500;
+    font-size:13px;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--brass);
+    margin-bottom:36px;
+    display:flex;
+    align-items:center;
+    gap:16px;
+  }
+  h2.head .dash{ width:26px; height:1px; background:var(--brass-dim); }
+
+  .lede{
+    font-family:'Poppins',sans-serif;
+    font-weight:500;
+    font-size:27px;
+    line-height:1.45;
+    color:var(--parchment);
+    max-width:700px;
+    margin-bottom:30px;
+  }
+  p{ color:#CFC5B2; font-size:16.5px; max-width:680px; margin-bottom:20px; }
+  p:last-child{ margin-bottom:0; }
+
+  /* ---------- PULL QUOTE ---------- */
+  .pullquote-wrap{ text-align:center; padding:20px 0 10px; }
+  .pullquote{
+    font-family:'Lora',serif;
+    font-style:italic;
+    font-weight:500;
+    font-size:34px;
+    line-height:1.45;
+    color:var(--parchment);
+    max-width:760px;
+    margin:0 auto;
+  }
+  .pq-rule{
+    width:64px; height:2px; background:var(--brass);
+    margin:34px auto;
+  }
+  .pq-cred{
+    font-family:'Poppins',sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--muted-2);
+  }
+
+  /* ---------- EDITORIAL NOTE ---------- */
+  .note{
+    border-left:2px solid var(--brass-dim);
+    background:rgba(192,146,63,0.045);
+    padding:18px 26px;
+    margin:28px 0 8px;
+    max-width:680px;
+  }
+  .note p{ color:var(--muted); font-size:14.5px; font-style:italic; margin:0; }
+
+  /* ---------- LYRICS ---------- */
+  .lyric-block{ margin-top:44px; }
+  .lyric-label{
+    font-family:'Poppins',sans-serif;
+    font-size:11.5px;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--muted-2);
+    margin-bottom:14px;
+    padding-bottom:10px;
+    border-bottom:1px solid var(--rule-soft);
+  }
+  .lyric-table{ margin-top:6px; }
+  .lyric-head, .lyric-row{
+    display:grid;
+    grid-template-columns:0.95fr 0.95fr 1.2fr;
+    column-gap:36px;
+    align-items:baseline;
+  }
+  .lyric-head{
+    padding:2px 0 12px;
+    margin-bottom:6px;
+    border-bottom:1px solid var(--rule);
+  }
+  .lyric-head .lyric-col-title{ margin-bottom:0; }
+  .lyric-row{ padding:7px 0; }
+  .lyric-row + .lyric-row{ border-top:1px solid rgba(238,228,208,0.04); }
+  .lyric-tr{
+    font-size:14.5px;
+    line-height:1.7;
+    color:#CFC5B2;
+  }
+  .lyric-col-title{
+    font-family:'Poppins',sans-serif;
+    font-size:10.5px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--brass-dim);
+    margin-bottom:10px;
+  }
+  .lyric-pa{
+    font-size:18px;
+    line-height:1.7;
+    color:var(--parchment);
+  }
+  .lyric-en{
+    font-size:14.5px;
+    line-height:1.7;
+    font-style:italic;
+    color:#B7AC98;
+  }
+  .lyric-note{
+    font-family:'Poppins',sans-serif;
+    font-size:12.5px;
+    color:var(--muted-2);
+    letter-spacing:0.02em;
+    margin-top:14px;
+    padding-top:10px;
+    border-top:1px dashed rgba(238,228,208,0.08);
+    font-style:italic;
+  }
+  .lyric-legend{
+    font-family:'Poppins',sans-serif;
+    font-size:12.5px; color:var(--muted-2); letter-spacing:0.02em;
+    margin-top:10px; max-width:680px;
+  }
+
+  /* ---------- 3D CAROUSEL ---------- */
+  .carousel{ margin-top:12px; }
+  .stage{
+    position:relative;
+    width:100%;                       /* stays inside the .wrap content margins */
+    height:calc(var(--ch, 250px) + 44px);
+    perspective:1400px;
+    overflow:hidden;
+    cursor:grab;
+    touch-action:pan-y;
+    outline:none;
+    user-select:none; -webkit-user-select:none;
+  }
+  .stage.dragging{ cursor:grabbing; }
+  .stage:focus-visible{ outline:1px solid var(--brass-dim); outline-offset:4px; }
+  .stage::after{                      /* soft floor glow */
+    content:""; position:absolute; left:50%; bottom:2px; width:62%; height:26px;
+    transform:translateX(-50%);
+    background:radial-gradient(ellipse at center, rgba(192,146,63,0.20), transparent 70%);
+    pointer-events:none;
+  }
+  .ring{
+    position:absolute; top:10px; left:50%;
+    width:var(--cw, 250px); height:var(--ch, 250px);
+    margin-left:calc(var(--cw, 250px) / -2);
+    transform-style:preserve-3d;
+    transition:transform .65s cubic-bezier(.22,.7,.2,1);
+  }
+  .stage.dragging .ring{ transition:none; }
+  .slide{
+    position:absolute; inset:0; margin:0;
+    overflow:hidden; background:#000;
+    border:1px solid rgba(192,146,63,0.35);
+    backface-visibility:hidden; -webkit-backface-visibility:hidden;
+  }
+  .slide img{
+    width:100%; height:100%; object-fit:cover; object-position:50% 22%; display:block;
+    filter:saturate(0.94) contrast(1.02);
+    transition:filter .65s ease, transform .45s cubic-bezier(.22,.7,.2,1);
+    transform-origin:50% 50%;
+    will-change:transform;
+    pointer-events:none; -webkit-user-drag:none;
+  }
+  .slide.zoomed img{ transform:scale(1.4); }
+  .stage.dragging .slide img{ transform:none; }
+  .zoom-hint{
+    display:none; text-align:center; margin-top:14px;
+    font-family:'Poppins',sans-serif; font-size:11.5px; letter-spacing:0.12em;
+    text-transform:uppercase; color:var(--muted-2);
+  }
+  .carousel.ready .zoom-hint{ display:block; }
+  .zoom-hint b{ color:var(--brass-dim); font-weight:500; }
+
+  /* ---------- LIGHTBOX ---------- */
+  .lb{
+    position:fixed; inset:0; z-index:1000;
+    display:none; flex-direction:column;
+    background:rgba(6,5,4,0.95);
+    -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px);
+  }
+  .lb.open{ display:flex; }
+  .lb-bar{
+    display:flex; align-items:center; justify-content:space-between; gap:16px;
+    padding:14px 22px;
+    font-family:'Poppins',sans-serif; color:var(--parchment);
+    border-bottom:1px solid var(--rule-soft);
+  }
+  .lb-cap{ font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:var(--muted); }
+  .lb-tools{ display:flex; align-items:center; gap:10px; }
+  .lb-btn{
+    min-width:38px; height:38px; padding:0 10px;
+    background:transparent; color:var(--brass);
+    border:1px solid var(--brass-dim); border-radius:50%;
+    font-size:18px; line-height:1; cursor:pointer;
+    transition:background .2s, color .2s;
+  }
+  .lb-btn:hover:not(:disabled){ background:var(--brass); color:var(--bg); }
+  .lb-btn:disabled{ opacity:.35; cursor:default; }
+  .lb-btn:focus-visible{ outline:1px solid var(--parchment); outline-offset:3px; }
+  .lb-btn.txt{ border-radius:19px; font-size:11px; letter-spacing:0.08em; font-family:'Poppins',sans-serif; }
+  .lb-zoom{ min-width:48px; text-align:center; font-size:12px; color:var(--muted); font-family:'Poppins',sans-serif; }
+  .lb-view{
+    position:relative; flex:1; min-height:0; overflow:hidden;
+    display:flex; align-items:center; justify-content:center;
+    touch-action:none; cursor:zoom-in; user-select:none; -webkit-user-select:none;
+  }
+  .lb-view.zoomed{ cursor:grab; }
+  .lb-view.panning{ cursor:grabbing; }
+  .lb-img{
+    max-width:92%; max-height:92%; object-fit:contain; display:block;
+    transform-origin:50% 50%;
+    transition:transform .25s cubic-bezier(.22,.7,.2,1);
+    -webkit-user-drag:none; pointer-events:none;
+    box-shadow:0 10px 60px rgba(0,0,0,.6);
+  }
+  .lb-view.panning .lb-img, .lb-view.pinching .lb-img{ transition:none; }
+  .lb-nav{
+    position:absolute; top:50%; transform:translateY(-50%);
+    width:44px; height:44px; border-radius:50%;
+    background:rgba(10,9,8,0.6); color:var(--brass);
+    border:1px solid var(--brass-dim); font-size:22px; cursor:pointer; z-index:2;
+  }
+  .lb-nav:hover{ background:var(--brass); color:var(--bg); }
+  .lb-nav.prev{ left:16px; } .lb-nav.next{ right:16px; }
+  .lb-help{
+    padding:10px 22px 14px; text-align:center;
+    font-family:'Poppins',sans-serif; font-size:11px; letter-spacing:0.08em; color:var(--muted-2);
+  }
+  .stage.dragging .slide img{ transition:none; }
+  .slide figcaption{
+    position:absolute; left:0; right:0; bottom:0;
+    padding:22px 14px 10px;
+    font-family:'Poppins',sans-serif;
+    font-size:10.5px;
+    letter-spacing:0.13em;
+    text-transform:uppercase;
+    color:var(--parchment);
+    background:linear-gradient(0deg, rgba(0,0,0,0.78), transparent);
+  }
+  .carousel-controls{
+    display:none; align-items:center; justify-content:center; gap:22px; margin-top:18px;
+  }
+  .carousel.ready .carousel-controls{ display:flex; }
+  .c-btn{
+    width:40px; height:40px; border-radius:50%;
+    background:transparent; color:var(--brass);
+    border:1px solid var(--brass-dim);
+    font-size:16px; line-height:1; cursor:pointer;
+    transition:background .2s, color .2s, border-color .2s;
+  }
+  .c-btn:hover{ background:var(--brass); color:var(--bg); border-color:var(--brass); }
+  .c-btn:focus-visible, .dot:focus-visible{ outline:1px solid var(--brass); outline-offset:3px; }
+  .dots{ display:flex; gap:10px; }
+  .dot{
+    width:8px; height:8px; padding:0; border-radius:50%;
+    background:transparent; border:1px solid var(--brass-dim); cursor:pointer;
+    transition:background .2s, transform .2s;
+  }
+  .dot.active{ background:var(--brass); border-color:var(--brass); transform:scale(1.25); }
+  /* no-JS fallback: simple equal-size grid */
+  .carousel:not(.ready) .stage{ height:auto; perspective:none; cursor:default; }
+  .carousel:not(.ready) .stage::after{ display:none; }
+  .carousel:not(.ready) .ring{ position:static; margin:0; width:auto; height:auto; display:grid; grid-template-columns:repeat(4,1fr); gap:6px; }
+  .carousel:not(.ready) .slide{ position:relative; aspect-ratio:1/1; }
+  .gallery-note{ margin-top:22px; }
+
+  /* ---------- WHY IT CAN CONNECT ---------- */
+  .why-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:22px 48px;
+    margin-top:8px;
+    max-width:820px;
+  }
+  .why-item{
+    padding-left:22px;
+    border-left:1px solid var(--rule);
+  }
+  .why-item .t{
+    font-family:'Poppins',sans-serif;
+    font-size:13.5px;
+    font-weight:600;
+    letter-spacing:0.02em;
+    color:var(--parchment);
+    margin-bottom:6px;
+  }
+  .why-item .d{ font-size:14.5px; color:var(--muted); line-height:1.6; }
+
+  /* ---------- TAGS ---------- */
+  .tags-strip{
+    padding-top:26px;
+    border-top:1px solid var(--rule);
+    font-family:'Poppins',sans-serif;
+    font-size:13.5px;
+    letter-spacing:0.02em;
+    color:var(--parchment);
+    line-height:2.1;
+  }
+  .tags-strip .sep{ color:var(--brass-dim); margin:0 12px; }
+
+  /* ---------- RELEASE INFO ---------- */
+  .info-table{ max-width:720px; margin-top:8px; }
+  .info-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    gap:24px;
+    padding:16px 0;
+    border-bottom:1px solid var(--rule-soft);
+  }
+  .info-row:first-child{ border-top:1px solid var(--rule-soft); }
+  .info-label{
+    font-family:'Poppins',sans-serif;
+    font-size:12px;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:var(--muted-2);
+    flex:0 0 200px;
+  }
+  .info-value{
+    font-size:16px;
+    color:var(--parchment);
+    text-align:right;
+    flex:1;
+  }
+  .info-value.brass{ color:var(--brass); }
+
+  /* ---------- FOOTER ---------- */
+  .footer{
+    padding:80px 0 60px;
+    text-align:center;
+  }
+  .footer .title{
+    font-family:'Poppins',sans-serif;
+    font-weight:500;
+    font-size:15px;
+    letter-spacing:0.06em;
+    color:var(--parchment);
+    margin-bottom:10px;
+  }
+  .footer .contact{
+    font-family:'Poppins',sans-serif;
+    font-size:14px;
+    color:var(--brass);
+    margin-bottom:36px;
+  }
+  .footer .platforms{
+    display:inline-block;
+    text-decoration:none;
+    font-family:'Poppins',sans-serif;
+    font-size:13px;
+    letter-spacing:0.08em;
+    color:var(--bg);
+    background:var(--brass);
+    padding:14px 30px;
+    margin-bottom:44px;
+  }
+  .footer .closing{
+    font-size:13px;
+    font-style:italic;
+    color:var(--muted-2);
+    max-width:480px;
+    margin:0 auto;
+  }
+  .footer .brandmark{
+    margin-top:52px;
+    font-family:'Poppins',sans-serif;
+    font-size:11px;
+    letter-spacing:0.2em;
+    text-transform:uppercase;
+    color:var(--muted-2);
+  }
+
+  .two-col{ display:grid; grid-template-columns:1fr 1fr; gap:60px; }
+
+  /* ---------- LINKS & BUTTONS ---------- */
+  .info-value a:not(.btn){ color:inherit; text-decoration:underline; text-decoration-color:var(--brass-dim); text-underline-offset:3px; }
+  a.btn{
+    display:inline-flex; align-items:center; justify-content:center;
+    width:280px; height:48px; padding:0 24px;
+    font-family:'Poppins','Carlito',Arial,sans-serif;
+    font-size:13px; font-weight:500; letter-spacing:0.06em; white-space:nowrap;
+    color:var(--bg); background:var(--brass);
+    border:1px solid var(--brass); border-radius:2px;
+    text-decoration:none;
+    transition:background .2s, color .2s;
+  }
+  a.btn:hover{ background:transparent; color:var(--brass); }
+  a.btn:focus-visible{ outline:1px solid var(--parchment); outline-offset:3px; }
+  .info-row-action{ align-items:center; padding:20px 0; }
+  .info-row-action .info-value{ display:flex; justify-content:flex-end; }
+  .footer .platforms:hover{ background:transparent; color:var(--brass); outline:1px solid var(--brass); }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width:720px){
+    .wrap{ padding:0 24px; }
+    .hero{ height:820px; }
+    .hero-content{ padding:0 24px 48px; }
+    .hero-title-pa{ font-size:46px; }
+    .hero-title-en{ font-size:15px; }
+    .hero-tagline{ font-size:18px; }
+    .hero-meta{ flex-direction:column; gap:8px; }
+    .section{ padding:64px 0; }
+    .lede{ font-size:22px; }
+    .pullquote{ font-size:25px; }
+    .why-grid{ grid-template-columns:1fr; gap:24px; }
+    .lyric-head{ display:none; }
+    .lyric-row{ grid-template-columns:1fr; row-gap:3px; padding:12px 0; }
+    .lyric-pa{ font-size:19px; }
+    .lyric-tr{ color:#A99F8B; }
+    .lb-help{ display:none; } .lb-nav{ display:none; } .lb-bar{ padding:10px 14px; }
+    .why-item[style]{ grid-column:auto !important; }
+    .info-row{ flex-direction:column; align-items:flex-start; gap:6px; }
+    .info-label{ flex:none; }
+    .info-value{ text-align:left; }
+    .info-row-action .info-value{ justify-content:flex-start; width:100%; }
+    a.btn{ width:100%; }
+  }
+  @media (prefers-reduced-motion:reduce){
+    .ring, .slide img, .lb-img{ transition:none; }
+  }
+</style>
+</head>
+<body>
+
+  <!-- ================= HERO ================= -->
+  <div class="hero">
+    <img src="assets/hero.jpg" alt="Hartaaj Music playing a bowed-string instrument in a stone archway">
+    <div class="hero-content">
+      <div class="hero-eyebrow"><span class="dash"></span>ELECTRONIC PRESS KIT</div>
+      <div class="hero-title-pa gurmukhi">ਵੇਲੇ ਦੀ ਮੋਹਰ</div>
+      <div class="hero-title-en">Vele di Mohar &nbsp;·&nbsp; Hartaaj Music</div>
+      <div class="hero-tagline">A Punjabi Sufi song about patience, perseverance and the day time itself puts its seal on honest effort — a reminder that a delay is not a denial.</div>
+      <div class="hero-meta">
+        <div><span>Genre</span> &nbsp;Punjabi Sufi / Contemporary Folk</div>
+        <div><span>Release</span> &nbsp;10 December 2026</div>
+        <div><span>Status</span> &nbsp;Independent Artist</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+<!-- When the official video / audio link is live, paste its YouTube embed iframe here. -->
+<div class="release-banner">
+  <div class="rb-k">New Release</div>
+  <div class="rb-d">10 December 2026</div>
+  <p class="rb-s">Vele di Mohar · Hartaaj Music · all major streaming platforms</p>
+</div>
+
+    <!-- ================= PRESS RELEASE ================= -->
+    <section class="section">
+      <h2 class="head"><span class="dash"></span>Press Release</h2>
+      <div class="lede">Hartaaj Music presents "Vele di Mohar" — a Punjabi Sufi reflection on patience, faith and the moment time stamps your effort as real.</div>
+      <p>"Vele di mohar" — the seal of time — is the song's central image. In old practice a seal made a document official; here it becomes a metaphor for the quiet moment when sustained effort is finally recognised, not by applause but by time itself. The song's answer to doubt is simple and steady: every fruit has its own season, and a delay is not a denial.</p>
+      <p>Written in Punjabi and steeped in the vocabulary of Punjabi spiritual life — <i>Rab Rakha</i>, <i>Chardi Kala</i>, <i>Akaal Purakh</i>, <i>Hausla Rakh</i> — the song moves from the patient labour of the seed in the soil of <i>sabr</i> (patience), through the uncertainty of closed doors and crooked roads, to a closing promise: the day your work receives the seal of time, it will not be only people who hold you up as an example.</p>
+      <p>The accompanying imagery keeps to the same stillness: the artist seated in a weathered stone archway, head bowed over a bowed-string instrument, unhurried and absorbed. The old instrument and the old stone carry the idea that lasting things are built slowly — an ancient voice answering a very current anxiety about speed, comparison and waiting.</p>
+      <p>For curators, "Vele di Mohar" sits naturally within Punjabi Sufi, contemporary folk, spiritual / reflective and independent Indian singer-songwriter programming — music for listeners who want a song that offers steadiness and a thought to carry, not only a hook.</p>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ================= ABOUT THE ARTIST ================= -->
+    <section class="section">
+      <h2 class="head"><span class="dash"></span>About Hartaaj Music</h2>
+      <p>Hartaaj Music is an independent Punjabi Sufi artist and self-releasing producer, writing and putting out original music without label backing or a booking agency behind it. That independence shapes the work itself: songs built around an idea worth sitting with, rather than a release schedule built around trends.</p>
+      <p>"Vele di Mohar" is written and directed entirely in-house — original Punjabi lyrics and creative direction by Hartaaj Music, produced with AI-assisted composition (Suno) and finished with hands-on human editing and mixing. It is shared here as an independent artist's release, seeking the same curatorial consideration as any other emerging voice in the Punjabi Sufi and contemporary folk space.</p>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ================= CURATOR HOOK ================= -->
+    <section class="section-tight pullquote-wrap">
+      <div class="pullquote">"A song for anyone who has ever wondered whether the wait is worth it: der da matlab inkaar nahin — delay does not mean denial."</div>
+      <div class="pq-rule"></div>
+      <div class="pq-cred">The Curator Hook</div>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ================= LYRICAL WORLD ================= -->
+    <section class="section">
+      <h2 class="head"><span class="dash"></span>Lyrical World</h2>
+      <p>The lyric concept revolves around patience, perseverance, faith and self-belief. The "mohar" (seal) of the title is not a literal stamp; it is the moment time itself authenticates honest effort. The emotional movement is from the weight of waiting toward settled confidence: keep walking, keep your heart clean, and let the season do its work.</p>
+
+      <div class="note">
+        <p>Editorial note: Gurmukhi spellings follow the supplied Roman-script lyric sheet line by line. English translations are interpretive renderings prepared for this EPK, and section names (Verse, Refrain, Chorus, etc.) are editorial labels for readability.</p>
+      </div>
+
+      <p class="lyric-legend">Each line is shown three ways: Punjabi (Gurmukhi), a phonetic English reading for pronunciation, and an English translation. The translation is an interpretive rendering, not a word-for-word gloss.</p>
+
+            <div class="lyric-block">
+        <div class="lyric-label">Intro</div>
+        <div class="lyric-table" role="table" aria-label="Lyrics: Punjabi, phonetic reading and English translation">
+          <div class="lyric-head" role="row">
+            <div class="lyric-col-title">Punjabi</div>
+            <div class="lyric-col-title">Phonetic (English Reading)</div>
+            <div class="lyric-col-title">English Translation</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਵੇਲੇ ਦੀ ਮੋਹਰ</div>
+            <div class="lyric-en" lang="pa-Latn">Vele di mohar</div>
+            <div class="lyric-tr" lang="en">The seal of time</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lyric-block">
+        <div class="lyric-label">Verse 1</div>
+        <div class="lyric-table" role="table" aria-label="Lyrics: Punjabi, phonetic reading and English translation">
+          <div class="lyric-head" role="row">
+            <div class="lyric-col-title">Punjabi</div>
+            <div class="lyric-col-title">Phonetic (English Reading)</div>
+            <div class="lyric-col-title">English Translation</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਮਿਹਨਤ ਦਾ ਰੰਗ ਫਿੱਕਾ ਨਹੀਂ</div>
+            <div class="lyric-en" lang="pa-Latn">Mehnat da rang phikka nahin</div>
+            <div class="lyric-tr" lang="en">The colour of hard work never fades,</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਭਾਵੇਂ ਵੇਲੇ ਲੰਮੇ ਹੋ ਜਾਣ</div>
+            <div class="lyric-en" lang="pa-Latn">Phaave vele lambe ho jaan</div>
+            <div class="lyric-tr" lang="en">even if the waiting grows long.</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਜੇ ਸੁਪਨੇ ਸੱਚੇ ਹੋਣ</div>
+            <div class="lyric-en" lang="pa-Latn">Je supne sache hon</div>
+            <div class="lyric-tr" lang="en">If your dreams are true,</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਉਹ ਕਦੇ ਵੀ ਕੱਚੇ ਨਾ ਰਹਿਣ</div>
+            <div class="lyric-en" lang="pa-Latn">O kade vi kachche na rahn</div>
+            <div class="lyric-tr" lang="en">they will never stay unripe.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lyric-block">
+        <div class="lyric-label">Verse 2</div>
+        <div class="lyric-table" role="table" aria-label="Lyrics: Punjabi, phonetic reading and English translation">
+          <div class="lyric-head" role="row">
+            <div class="lyric-col-title">Punjabi</div>
+            <div class="lyric-col-title">Phonetic (English Reading)</div>
+            <div class="lyric-col-title">English Translation</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਦਿਲ ਜੇ ਆਪਣਾ ਸਾਫ਼ ਰਹੇ</div>
+            <div class="lyric-en" lang="pa-Latn">Dil je apna saaf rahe</div>
+            <div class="lyric-tr" lang="en">If your heart stays clean,</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਰਾਹ ਵੀ ਆਪਣਾ ਬਣ ਜਾਂਦਾ</div>
+            <div class="lyric-en" lang="pa-Latn">Raah vi apna ban jaanda</div>
+            <div class="lyric-tr" lang="en">the path becomes your own.</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਰੱਬ ਜਿਸ ਉੱਤੇ ਨਜ਼ਰ ਕਰੇ</div>
+            <div class="lyric-en" lang="pa-Latn">Rabb jis utte nazar kare</div>
+            <div class="lyric-tr" lang="en">On whomever God casts a glance,</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਵੇਲਾ ਵੀ ਸਿਰ ਨਿਭਾਉਂਦਾ</div>
+            <div class="lyric-en" lang="pa-Latn">Vela vi sir nibhanda</div>
+            <div class="lyric-tr" lang="en">time itself stands by them to the end.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lyric-block">
+        <div class="lyric-label">Verse 3</div>
+        <div class="lyric-table" role="table" aria-label="Lyrics: Punjabi, phonetic reading and English translation">
+          <div class="lyric-head" role="row">
+            <div class="lyric-col-title">Punjabi</div>
+            <div class="lyric-col-title">Phonetic (English Reading)</div>
+            <div class="lyric-col-title">English Translation</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਹਰ ਦਰ ਖੁੱਲ੍ਹਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ</div>
+            <div class="lyric-en" lang="pa-Latn">Har dar khulna laazmi nahin</div>
+            <div class="lyric-tr" lang="en">Not every door is bound to open,</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਹਰ ਰਾਹ ਸਿੱਧਾ ਹੁੰਦਾ ਨਹੀਂ</div>
+            <div class="lyric-en" lang="pa-Latn">Har raah seedha hunda nahin</div>
+            <div class="lyric-tr" lang="en">and not every road runs straight.</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਜਿਸ ਕਦਮ ਇਰਾਦੇ ਵਾਲੇ</div>
+            <div class="lyric-en" lang="pa-Latn">Jis kadam irade wale</div>
+            <div class="lyric-tr" lang="en">The one whose steps carry intention —</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਉਸਦਾ ਸਫ਼ਰ ਅਧੂਰਾ ਨਹੀਂ</div>
+            <div class="lyric-en" lang="pa-Latn">Usda safar adhura naeen</div>
+            <div class="lyric-tr" lang="en">their journey is never left unfinished.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lyric-block">
+        <div class="lyric-label">Verse 4</div>
+        <div class="lyric-table" role="table" aria-label="Lyrics: Punjabi, phonetic reading and English translation">
+          <div class="lyric-head" role="row">
+            <div class="lyric-col-title">Punjabi</div>
+            <div class="lyric-col-title">Phonetic (English Reading)</div>
+            <div class="lyric-col-title">English Translation</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਜਿਹੜੇ ਲੋਕ ਨਸੀਬ ਦੇ ਹੋਣ</div>
+            <div class="lyric-en" lang="pa-Latn">Jehre log naseeb de hon</div>
+            <div class="lyric-tr" lang="en">Those who are destiny's own people</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਉਹ ਮੁੜ ਕੇ ਨਾਲ ਖੜ੍ਹੇ ਹੋਣ</div>
+            <div class="lyric-en" lang="pa-Latn">O mud ke naal khade hon</div>
+            <div class="lyric-tr" lang="en">will turn back and stand beside you.</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਜਦ ਮਿਹਨਤ ਦੀ ਰੁੱਤ ਪੱਕ ਜਾਵੇ</div>
+            <div class="lyric-en" lang="pa-Latn">Jad mehnat di rut pak jaave</div>
+            <div class="lyric-tr" lang="en">When the season of your effort ripens,</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਹੱਥ ਵੀ ਸਹੀ ਮਿਲੇ ਹੋਣ</div>
+            <div class="lyric-en" lang="pa-Latn">Hath vi sahi mile hon</div>
+            <div class="lyric-tr" lang="en">may the right hands be there to meet yours.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lyric-block">
+        <div class="lyric-label">Refrain</div>
+        <div class="lyric-table" role="table" aria-label="Lyrics: Punjabi, phonetic reading and English translation">
+          <div class="lyric-head" role="row">
+            <div class="lyric-col-title">Punjabi</div>
+            <div class="lyric-col-title">Phonetic (English Reading)</div>
+            <div class="lyric-col-title">English Translation</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਰੱਬ ਰਾਖਾ</div>
+            <div class="lyric-en" lang="pa-Latn">Rab Rakha</div>
+            <div class="lyric-tr" lang="en">God is the protector.</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਹੌਸਲਾ ਰੱਖ</div>
+            <div class="lyric-en" lang="pa-Latn">Hausla rakh</div>
+            <div class="lyric-tr" lang="en">Keep your courage.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lyric-block">
+        <div class="lyric-label">Chorus</div>
+        <div class="lyric-table" role="table" aria-label="Lyrics: Punjabi, phonetic reading and English translation">
+          <div class="lyric-head" role="row">
+            <div class="lyric-col-title">Punjabi</div>
+            <div class="lyric-col-title">Phonetic (English Reading)</div>
+            <div class="lyric-col-title">English Translation</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਸਬਰ ਦੀ ਮਿੱਟੀ ਵਿੱਚ ਬੀਜ ਇਰਾਦੇ ਦਾ</div>
+            <div class="lyric-en" lang="pa-Latn">Sabr di mitti vich beej irade da</div>
+            <div class="lyric-tr" lang="en">In the soil of patience, sow the seed of intention.</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਫਲ</div>
+            <div class="lyric-en" lang="pa-Latn">Phal</div>
+            <div class="lyric-tr" lang="en">The fruit —</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਵੇਲਾ ਆਪ ਦੇਵੇਗਾ</div>
+            <div class="lyric-en" lang="pa-Latn">Vela aap dewe ga</div>
+            <div class="lyric-tr" lang="en">time itself will give it.</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਤੁਰਦਾ ਰਹਿ</div>
+            <div class="lyric-en" lang="pa-Latn">Turda reh</div>
+            <div class="lyric-tr" lang="en">Keep walking.</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਰੁਕਣਾ ਨਹੀਂ</div>
+            <div class="lyric-en" lang="pa-Latn">Rukna nahi</div>
+            <div class="lyric-tr" lang="en">Do not stop.</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਵੇਲੇ ਦੀ ਮੋਹਰ</div>
+            <div class="lyric-en" lang="pa-Latn">Vele di mohar</div>
+            <div class="lyric-tr" lang="en">The seal of time</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਮੁੱਕਦੀ ਨਹੀਂ</div>
+            <div class="lyric-en" lang="pa-Latn">Mukdi nahin</div>
+            <div class="lyric-tr" lang="en">never runs out.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lyric-block">
+        <div class="lyric-label">Verse 5</div>
+        <div class="lyric-table" role="table" aria-label="Lyrics: Punjabi, phonetic reading and English translation">
+          <div class="lyric-head" role="row">
+            <div class="lyric-col-title">Punjabi</div>
+            <div class="lyric-col-title">Phonetic (English Reading)</div>
+            <div class="lyric-col-title">English Translation</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਜਿਸਨੇ ਦਿਲੋਂ ਗ਼ਮ ਨਿਭਾਇਆ</div>
+            <div class="lyric-en" lang="pa-Latn">Jisne dilon gham nibhaaya</div>
+            <div class="lyric-tr" lang="en">The one who carried sorrow with a whole heart —</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਰੱਬ ਨੇ ਓਹਦਾ ਰਾਹ ਬਣਾਇਆ</div>
+            <div class="lyric-en" lang="pa-Latn">Rabb ne ohda raah banaaya</div>
+            <div class="lyric-tr" lang="en">God has made a path for them.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lyric-block">
+        <div class="lyric-label">Refrain</div>
+        <div class="lyric-table" role="table" aria-label="Lyrics: Punjabi, phonetic reading and English translation">
+          <div class="lyric-head" role="row">
+            <div class="lyric-col-title">Punjabi</div>
+            <div class="lyric-col-title">Phonetic (English Reading)</div>
+            <div class="lyric-col-title">English Translation</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਚੜ੍ਹਦੀ ਕਲਾ</div>
+            <div class="lyric-en" lang="pa-Latn">Chardi kala</div>
+            <div class="lyric-tr" lang="en">Ever-rising spirit.</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਹੌਸਲਾ ਰੱਖ</div>
+            <div class="lyric-en" lang="pa-Latn">Hausla rakh</div>
+            <div class="lyric-tr" lang="en">Keep your courage.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lyric-block">
+        <div class="lyric-label">Second Chorus</div>
+        <div class="lyric-table" role="table" aria-label="Lyrics: Punjabi, phonetic reading and English translation">
+          <div class="lyric-head" role="row">
+            <div class="lyric-col-title">Punjabi</div>
+            <div class="lyric-col-title">Phonetic (English Reading)</div>
+            <div class="lyric-col-title">English Translation</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਦੇਰ ਦਾ ਮਤਲਬ ਇਨਕਾਰ ਨਹੀਂ</div>
+            <div class="lyric-en" lang="pa-Latn">Der da matlab inkaar nahin</div>
+            <div class="lyric-tr" lang="en">Delay does not mean denial.</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਅਕਾਲ ਪੁਰਖ</div>
+            <div class="lyric-en" lang="pa-Latn">Akaal Purakh</div>
+            <div class="lyric-tr" lang="en">The Timeless One</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਹਰ ਫਲ ਨੂੰ ਆਪਣਾ ਵੇਲਾ ਦਿੰਦਾ</div>
+            <div class="lyric-en" lang="pa-Latn">Har phal nu apna vela dinda</div>
+            <div class="lyric-tr" lang="en">gives every fruit its own time.</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਰੱਬ ਰਾਖਾ</div>
+            <div class="lyric-en" lang="pa-Latn">Rab raakha</div>
+            <div class="lyric-tr" lang="en">God is the protector.</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਤੁਰਦਾ ਰਹਿ</div>
+            <div class="lyric-en" lang="pa-Latn">Turda reh</div>
+            <div class="lyric-tr" lang="en">Keep walking.</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਭਾਵੇਂ ਕੱਲਾ ਹੋਵੇ</div>
+            <div class="lyric-en" lang="pa-Latn">Bhaavein kala howe</div>
+            <div class="lyric-tr" lang="en">Even if you are alone,</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਹੱਸਦਾ ਰਹਿ</div>
+            <div class="lyric-en" lang="pa-Latn">Hasda reh</div>
+            <div class="lyric-tr" lang="en">keep smiling —</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਭਾਵੇਂ ਦੁੱਖ ਦਾ ਵੇਲਾ ਹੋਵੇ</div>
+            <div class="lyric-en" lang="pa-Latn">Bhavein dukh da vela howe</div>
+            <div class="lyric-tr" lang="en">even if it is a time of sorrow.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lyric-block">
+        <div class="lyric-label">Bridge</div>
+        <div class="lyric-table" role="table" aria-label="Lyrics: Punjabi, phonetic reading and English translation">
+          <div class="lyric-head" role="row">
+            <div class="lyric-col-title">Punjabi</div>
+            <div class="lyric-col-title">Phonetic (English Reading)</div>
+            <div class="lyric-col-title">English Translation</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਜਿਸ ਦਿਨ ਤੇਰੀ ਮਿਹਨਤ 'ਤੇ</div>
+            <div class="lyric-en" lang="pa-Latn">Jis din teri mehnat te</div>
+            <div class="lyric-tr" lang="en">The day your effort</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਵੇਲੇ ਦੀ ਮੋਹਰ ਲੱਗੀ</div>
+            <div class="lyric-en" lang="pa-Latn">Vele di mohar lagi</div>
+            <div class="lyric-tr" lang="en">receives the seal of time,</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਲੋਕ ਨਹੀਂ, ਵਕ਼ਤ ਵੀ ਤੇਰੀ ਮਿਸਾਲ ਦਿੰਦਾ ਕਰੇਂਗਾ</div>
+            <div class="lyric-en" lang="pa-Latn">Log nahin, vakht vi teri misaal dinda karenga</div>
+            <div class="lyric-tr" lang="en">not only people — time itself will hold you up as an example.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lyric-block">
+        <div class="lyric-label">Outro</div>
+        <div class="lyric-table" role="table" aria-label="Lyrics: Punjabi, phonetic reading and English translation">
+          <div class="lyric-head" role="row">
+            <div class="lyric-col-title">Punjabi</div>
+            <div class="lyric-col-title">Phonetic (English Reading)</div>
+            <div class="lyric-col-title">English Translation</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਚੜ੍ਹਦੀ ਕਲਾ</div>
+            <div class="lyric-en" lang="pa-Latn">Chardi kala</div>
+            <div class="lyric-tr" lang="en">Ever-rising spirit.</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਰੱਬ ਰਾਖਾ</div>
+            <div class="lyric-en" lang="pa-Latn">Rab Raakha</div>
+            <div class="lyric-tr" lang="en">God is the protector.</div>
+          </div>
+          <div class="lyric-row" role="row">
+            <div class="lyric-pa gurmukhi" lang="pa">ਹੌਸਲਾ ਰੱਖ, ਸੱਚ ਵੇ</div>
+            <div class="lyric-en" lang="pa-Latn">Hosla rakh, sach we</div>
+            <div class="lyric-tr" lang="en">Keep your courage — stay true, O friend.</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="height:20px;"></div>
+      <div class="lyric-label" style="margin-bottom:24px;">Words Worth Knowing</div>
+      <div class="why-grid">
+        <div class="why-item"><div class="t">Vele di mohar · ਵੇਲੇ ਦੀ ਮੋਹਰ</div><div class="d">"The seal of time" — the moment time authenticates sustained, honest effort.</div></div>
+        <div class="why-item"><div class="t">Rab Rakha · ਰੱਬ ਰਾਖਾ</div><div class="d">A common Punjabi blessing: God is the protector.</div></div>
+        <div class="why-item"><div class="t">Chardi Kala · ਚੜ੍ਹਦੀ ਕਲਾ</div><div class="d">Ever-rising spirit — staying buoyant and optimistic through hardship.</div></div>
+        <div class="why-item"><div class="t">Hausla Rakh · ਹੌਸਲਾ ਰੱਖ</div><div class="d">Keep courage; hold your nerve and keep going.</div></div>
+        <div class="why-item" style="grid-column:1/3;"><div class="t">Akaal Purakh · ਅਕਾਲ ਪੁਰਖ</div><div class="d">"The Timeless One" — a name for the divine beyond time, which sits well with a song about trusting time's own pace.</div></div>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ================= VISUAL IDENTITY ================= -->
+    <section class="section">
+      <h2 class="head"><span class="dash"></span>Visual &amp; Artist Identity</h2>
+      <p>The image direction for "Vele di Mohar" presents the artist as a modern Punjabi Sufi storyteller rather than a conventional pop persona: still, absorbed and unhurried, seated in a weathered stone archway with a bowed-string instrument. The frames below move through introspective, heritage, golden-hour, twilight and archival moods, supporting heritage, performance and contemporary editorial contexts.</p>
+
+      <div class="carousel" id="carousel" role="region" aria-roledescription="carousel" aria-label="Artist image gallery">
+        <div class="stage" id="stage" tabindex="0" aria-live="off">
+          <div class="ring" id="ring">
+            <figure class="slide"><img src="assets/g1_introspective.jpg" alt="Introspective portrait with bowed-string instrument" draggable="false"><figcaption>Introspective</figcaption></figure>
+            <figure class="slide"><img src="assets/g2_bowed_strings.jpg" alt="Hands and bow on the instrument" draggable="false"><figcaption>The Bowed Strings</figcaption></figure>
+            <figure class="slide"><img src="assets/g3_heritage_archway.jpg" alt="Full-length portrait in a heritage stone archway" draggable="false"><figcaption>Heritage archway</figcaption></figure>
+            <figure class="slide"><img src="assets/g4_golden_hour.jpg" alt="Warm golden-hour portrait" draggable="false"><figcaption>Golden hour</figcaption></figure>
+            <figure class="slide"><img src="assets/g5_twilight.jpg" alt="Cool twilight portrait" draggable="false"><figcaption>Twilight</figcaption></figure>
+            <figure class="slide"><img src="assets/g6_archival.jpg" alt="Archival sepia portrait" draggable="false"><figcaption>Archival</figcaption></figure>
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button type="button" class="c-btn" id="cPrev" aria-label="Previous image">&#8249;</button>
+          <div class="dots" id="cDots"></div>
+          <button type="button" class="c-btn" id="cNext" aria-label="Next image">&#8250;</button>
+        </div>
+      </div>
+      <div class="zoom-hint"><b>Hover</b> to zoom &nbsp;·&nbsp; <b>Click</b> to enlarge</div>
+      <p class="gallery-note" style="font-size:13px; color:var(--muted-2); font-style:italic;">Full editorial photo sheet — including serene and archival heritage frames — available on request.</p>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ================= CURATOR / EDITOR PITCH ================= -->
+    <section class="section">
+      <h2 class="head"><span class="dash"></span>Curator / Editor Pitch</h2>
+      <p>"Vele di Mohar" is a contemporary Punjabi Sufi song built around a timeless idea: effort that is honest and patient will, in its own season, be recognised by time itself. Hartaaj Music brings that thought into a modern independent music setting, using Sufi-inflected writing, Punjabi spiritual vocabulary and an earthy bowed-string palette to speak about waiting, faith and perseverance without turning the message into a sermon. It is steadying, rooted and emotionally accessible — a strong fit for discovery playlists, motivation-with-meaning and culture-led programming, and editorial stories around meaningful Indian music.</p>
+
+      <div style="height:44px;"></div>
+
+      <div class="lyric-label" style="margin-bottom:24px;">Why It Can Connect</div>
+      <div class="why-grid">
+        <div class="why-item">
+          <div class="t">Universal theme</div>
+          <div class="d">Waiting, doubt and perseverance are instantly relatable beyond language.</div>
+        </div>
+        <div class="why-item">
+          <div class="t">Strong cultural texture</div>
+          <div class="d">Punjabi spiritual vocabulary — Rab Rakha, Chardi Kala, Akaal Purakh — and folk-rooted instrumentation give the song a clear identity.</div>
+        </div>
+        <div class="why-item">
+          <div class="t">Contemporary relevance</div>
+          <div class="d">"Delay does not mean denial" speaks to a generation measuring itself against instant results.</div>
+        </div>
+        <div class="why-item">
+          <div class="t">Visual consistency</div>
+          <div class="d">The stone-archway imagery supports both heritage-focused and modern editorial placements.</div>
+        </div>
+        <div class="why-item" style="grid-column:1/3;">
+          <div class="t">Independent voice</div>
+          <div class="d">The song is positioned around meaning and authorship rather than trend-chasing.</div>
+        </div>
+      </div>
+
+      <div style="height:52px;"></div>
+
+      <div class="tags-strip">
+        Punjabi Sufi<span class="sep">·</span>Indian Independent<span class="sep">·</span>Contemporary Folk<span class="sep">·</span>Spiritual / Reflective<span class="sep">·</span>Desi Roots<span class="sep">·</span>Singer-Songwriter<span class="sep">·</span>Meaningful Music<span class="sep">·</span>Punjabi Culture<span class="sep">·</span>Soulful<span class="sep">·</span>Acoustic / Organic<span class="sep">·</span>Chardi Kala<span class="sep">·</span>Resilience
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ================= RELEASE INFORMATION ================= -->
+    <section class="section">
+      <h2 class="head"><span class="dash"></span>Release Information</h2>
+      <div class="info-table">
+        <div class="info-row"><div class="info-label">Track</div><div class="info-value">Vele di Mohar (ਵੇਲੇ ਦੀ ਮੋਹਰ)</div></div>
+        <div class="info-row"><div class="info-label">Artist</div><div class="info-value">Hartaaj Music — Independent Artist</div></div>
+        <div class="info-row"><div class="info-label">Positioning</div><div class="info-value">Punjabi Sufi / Contemporary Folk</div></div>
+        <div class="info-row"><div class="info-label">Production</div><div class="info-value">Original songwriting &amp; direction by Hartaaj Music · AI-assisted composition (Suno Pro Subscription) · human-edited &amp; mixed</div></div>
+        <div class="info-row"><div class="info-label">Core themes</div><div class="info-value">Patience · Perseverance · Faith · Resilience</div></div>
+        <div class="info-row"><div class="info-label">Official YouTube Channel</div><div class="info-value brass"><a href="https://www.youtube.com/@Hartaajmusic" target="_blank" rel="noopener noreferrer">youtube.com/@Hartaajmusic</a></div></div>
+        <div class="info-row"><div class="info-label">Press assets</div><div class="info-value">Artist portraits / editorial photo sheet and cover art included in this EPK</div></div>
+        <div class="info-row"><div class="info-label">Release date</div><div class="info-value">10th December 2026</div></div>
+        <div class="info-row"><div class="info-label">ISRC / UPC</div><div class="info-value">INN2I2671184 / 8909571343504</div></div>
+        <div class="info-row"><div class="info-label">Contact / booking</div><div class="info-value"><a href="mailto:hartaaj007@gmail.com">hartaaj007@gmail.com</a></div></div>
+        <div class="info-row info-row-action"><div class="info-label">Streaming Platforms Artist LinkMaster</div><div class="info-value"><a class="btn" href="https://madver.se/hartaajmusic" target="_blank" rel="noopener noreferrer">Streaming Platforms Linktree</a></div></div>
+        <div class="info-row info-row-action"><div class="info-label">Radio edit / WAV</div><div class="info-value"><a class="btn" href="https://drive.google.com/uc?export=download&id=1Ob3uyqfiFBWuASOBXHwH5TD3x2QLK-Ns" target="_blank" rel="noopener noreferrer">Download 3m50s Radio Edit Wav File</a></div></div>
+        <div class="info-row info-row-action"><div class="info-label">Pre Save on Spotify & Apple Music</div><div class="info-value"><a class="btn" href="https://madver.se/presave/vele-di-mohar" target="_blank" rel="noopener noreferrer">Pre Save Here</a></div></div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <div class="footer">
+    <div class="title">Hartaaj Music</div>
+    <div class="contact">hartaaj007@gmail.com</div>
+    <a class="platforms" href="https://linktr.ee/hartaajmusic" target="_blank" rel="noopener noreferrer">▸ Linktree of all Music Platforms Listing — Vele di Mohar Song</a>
+    <div class="closing">EPK prepared for playlist curators, music editors, radio / digital programmers, press and cultural media.</div>
+    <div class="brandmark">Vele di Mohar — Hartaaj Music</div>
+  </div>
+
+
+<!-- ================= IMAGE VIEWER (zoom in / out) ================= -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+  <div class="lb-bar">
+    <div class="lb-cap" id="lbCap"></div>
+    <div class="lb-tools">
+      <button type="button" class="lb-btn" id="lbOut" aria-label="Zoom out">&minus;</button>
+      <div class="lb-zoom" id="lbPct" aria-live="polite">100%</div>
+      <button type="button" class="lb-btn" id="lbIn" aria-label="Zoom in">+</button>
+      <button type="button" class="lb-btn txt" id="lbReset" aria-label="Reset zoom">RESET</button>
+      <button type="button" class="lb-btn" id="lbClose" aria-label="Close viewer">&times;</button>
+    </div>
+  </div>
+  <div class="lb-view" id="lbView">
+    <button type="button" class="lb-nav prev" id="lbPrev" aria-label="Previous image">&#8249;</button>
+    <img class="lb-img" id="lbImg" alt="" draggable="false">
+    <button type="button" class="lb-nav next" id="lbNext" aria-label="Next image">&#8250;</button>
+  </div>
+  <div class="lb-help">Scroll or pinch to zoom &nbsp;·&nbsp; double-click to toggle &nbsp;·&nbsp; drag to pan &nbsp;·&nbsp; arrows to browse &nbsp;·&nbsp; Esc to close</div>
+</div>
+
+<script>
+(function(){
+  var root = document.getElementById('carousel');
+  if(!root) return;
+  var stage = document.getElementById('stage');
+  var ring  = document.getElementById('ring');
+  var dotsWrap = document.getElementById('cDots');
+  var originals = Array.prototype.slice.call(ring.children);
+  var N = originals.length;
+
+  /* Duplicate the set once so the ring has 8 faces (opposite faces are never visible together) */
+  originals.forEach(function(el){
+    var c = el.cloneNode(true);
+    c.setAttribute('aria-hidden','true');
+    c.querySelector('img').alt = '';
+    ring.appendChild(c);
+  });
+  var slides = Array.prototype.slice.call(ring.children);
+  var total = slides.length, step = 360 / total;
+  var angle = 0, radius = 0, lastIdx = null;
+  var dragging = false, startX = 0, startAngle = 0, moved = false;
+  var timer = null, stopped = false;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var dots = originals.map(function(el, i){
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'dot';
+    b.setAttribute('aria-label', 'Show image ' + (i+1) + ' of ' + N);
+    b.addEventListener('click', function(){ userAction(); goToReal(i); });
+    dotsWrap.appendChild(b);
+    return b;
+  });
+
+  function layout(){
+    var cw = stage.clientWidth;
+    var w = Math.max(150, Math.min(250, cw * 0.34));      /* equal width & height for every picture */
+    radius = Math.round((w / 2) / Math.tan(Math.PI / total) * 1.12);
+    stage.style.setProperty('--cw', w + 'px');
+    stage.style.setProperty('--ch', w + 'px');
+    slides.forEach(function(s, i){
+      s.style.transform = 'rotateY(' + (i * step) + 'deg) translateZ(' + radius + 'px)';
+    });
+    render();
+  }
+
+  function render(){
+    ring.style.transform = 'translateZ(' + (-radius) + 'px) rotateY(' + angle + 'deg)';
+    slides.forEach(function(s, i){
+      var d = ((((i * step + angle) % 360) + 540) % 360) - 180;
+      var b = 1 - 0.55 * Math.min(Math.abs(d) / 90, 1);
+      s.firstElementChild.style.filter = 'saturate(0.94) contrast(1.02) brightness(' + b.toFixed(2) + ')';
+    });
+    var idx = Math.round(-angle / step);
+    if(idx !== lastIdx){
+      lastIdx = idx;
+      var real = ((idx % N) + N) % N;
+      dots.forEach(function(d, i){
+        d.classList.toggle('active', i === real);
+        if(i === real) d.setAttribute('aria-current','true'); else d.removeAttribute('aria-current');
+      });
+    }
+  }
+
+  function snapTo(idx){ angle = -idx * step; render(); }
+  function current(){ return Math.round(-angle / step); }
+  function next(){ snapTo(current() + 1); }
+  function prev(){ snapTo(current() - 1); }
+  function goToReal(j){
+    var idx = current(), real = ((idx % N) + N) % N;
+    var delta = ((j - real) + N) % N;
+    if(delta > N / 2) delta -= N;
+    snapTo(idx + delta);
+  }
+
+  /* Autoplay: gentle, pauses on hover/focus, stops for good after any manual interaction */
+  function startAuto(){
+    if(reduce || stopped || timer) return;
+    timer = setInterval(next, 4500);
+  }
+  function pauseAuto(){ clearInterval(timer); timer = null; }
+  function userAction(){ stopped = true; pauseAuto(); }
+
+  stage.addEventListener('mouseenter', pauseAuto);
+  stage.addEventListener('mouseleave', startAuto);
+  stage.addEventListener('focus', pauseAuto);
+  stage.addEventListener('blur', startAuto);
+
+  /* Drag / swipe */
+  stage.addEventListener('pointerdown', function(e){
+    if(e.pointerType === 'mouse' && e.button !== 0) return;
+    userAction();
+    dragging = true; moved = false;
+    startX = e.clientX; startAngle = angle;
+    stage.classList.add('dragging');
+    try{ stage.setPointerCapture(e.pointerId); }catch(_){}
+  });
+  stage.addEventListener('pointermove', function(e){
+    if(!dragging) return;
+    var dx = e.clientX - startX;
+    if(Math.abs(dx) > 3) moved = true;
+    angle = startAngle + dx * 0.35;
+    render();
+  });
+  function endDrag(e){
+    if(!dragging) return;
+    dragging = false;
+    stage.classList.remove('dragging');
+    if(!moved && e && e.type === 'pointerup') handleTap(e);
+    else snapTo(Math.round(-angle / step));
+  }
+
+  /* Tap / click: front picture opens the viewer, a side picture rotates to the front */
+  function handleTap(e){
+    var els = document.elementsFromPoint(e.clientX, e.clientY), hit = null;
+    for(var k = 0; k < els.length; k++){
+      var f = els[k].closest ? els[k].closest('.slide') : null;
+      if(f && slides.indexOf(f) > -1){ hit = f; break; }
+    }
+    if(!hit){ snapTo(Math.round(-angle / step)); return; }
+    var i = slides.indexOf(hit), cur = ((current() % total) + total) % total;
+    if(i === cur){
+      snapTo(current());
+      openViewer(i % N);
+    } else {
+      var d = ((i - cur) + total) % total; if(d > total / 2) d -= total;
+      snapTo(current() + d);
+    }
+  }
+
+  /* Hover zoom: picture under the pointer magnifies toward the pointer, eases back out on leave */
+  var hovered = null;
+  function unzoom(){
+    if(hovered){ hovered.classList.remove('zoomed'); hovered = null; }
+  }
+  stage.addEventListener('pointermove', function(e){
+    if(dragging || e.pointerType !== 'mouse') return;
+    var f = e.target.closest ? e.target.closest('.slide') : null;
+    if(!f){ unzoom(); return; }
+    var r = f.getBoundingClientRect();
+    var x = Math.max(0, Math.min(100, (e.clientX - r.left) / r.width * 100));
+    var y = Math.max(0, Math.min(100, (e.clientY - r.top) / r.height * 100));
+    var img = f.firstElementChild;
+    img.style.transformOrigin = x.toFixed(1) + '% ' + y.toFixed(1) + '%';
+    if(hovered !== f){ unzoom(); hovered = f; f.classList.add('zoomed'); }
+  });
+  stage.addEventListener('pointerleave', unzoom);
+  stage.addEventListener('pointerdown', unzoom);
+  stage.addEventListener('pointerup', endDrag);
+  stage.addEventListener('pointercancel', endDrag);
+
+  stage.addEventListener('keydown', function(e){
+    if(e.key === 'ArrowRight'){ userAction(); next(); e.preventDefault(); }
+    if(e.key === 'ArrowLeft'){ userAction(); prev(); e.preventDefault(); }
+  });
+  document.getElementById('cNext').addEventListener('click', function(){ userAction(); next(); });
+  document.getElementById('cPrev').addEventListener('click', function(){ userAction(); prev(); });
+
+  window.addEventListener('resize', layout);
+  root.classList.add('ready');
+  layout();
+  startAuto();
+
+  /* ================= VIEWER: zoom in / out, pan, pinch, browse ================= */
+  var lb = document.getElementById('lb'), lbView = document.getElementById('lbView'),
+      lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap'),
+      lbPct = document.getElementById('lbPct'), lbIn = document.getElementById('lbIn'),
+      lbOut = document.getElementById('lbOut'), lbReset = document.getElementById('lbReset');
+  var MIN = 1, MAX = 3.5, sc = 1, tx = 0, ty = 0, vIdx = 0, lastFocus = null;
+  var ptrs = {}, panStart = null, pinchStart = null, lastTap = 0;
+
+  function clampPan(){
+    var vw = lbView.clientWidth, vh = lbView.clientHeight;
+    var mx = Math.max(0, (lbImg.offsetWidth * sc - vw) / 2);
+    var my = Math.max(0, (lbImg.offsetHeight * sc - vh) / 2);
+    tx = Math.max(-mx, Math.min(mx, tx));
+    ty = Math.max(-my, Math.min(my, ty));
+  }
+  function paint(){
+    clampPan();
+    lbImg.style.transform = 'translate(' + tx.toFixed(1) + 'px,' + ty.toFixed(1) + 'px) scale(' + sc.toFixed(3) + ')';
+    lbPct.textContent = Math.round(sc * 100) + '%';
+    lbIn.disabled = sc >= MAX - 0.001; lbOut.disabled = sc <= MIN + 0.001;
+    lbView.classList.toggle('zoomed', sc > 1.001);
+  }
+  function zoomAt(ns, cx, cy){                 /* keep the point under the cursor fixed */
+    ns = Math.max(MIN, Math.min(MAX, ns));
+    var r = lbView.getBoundingClientRect();
+    var px = cx - (r.left + r.width / 2), py = cy - (r.top + r.height / 2);
+    var k = ns / sc;
+    tx = px - (px - tx) * k; ty = py - (py - ty) * k;
+    sc = ns;
+    if(sc <= MIN + 0.001){ tx = 0; ty = 0; }
+    paint();
+  }
+  function center(){ var r = lbView.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; }
+  function show(i){
+    vIdx = ((i % N) + N) % N;
+    var src = originals[vIdx];
+    lbImg.src = src.querySelector('img').getAttribute('src');
+    lbImg.alt = src.querySelector('img').alt;
+    lbCap.textContent = src.querySelector('figcaption').textContent;
+    sc = 1; tx = 0; ty = 0; paint();
+  }
+  function openViewer(i){
+    userAction();
+    lastFocus = document.activeElement;
+    lb.hidden = false; lb.classList.add('open');
+    document.documentElement.style.overflow = 'hidden';
+    show(i);
+    document.getElementById('lbClose').focus();
+  }
+  function closeViewer(){
+    lb.classList.remove('open'); lb.hidden = true;
+    document.documentElement.style.overflow = '';
+    goToReal(vIdx);
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  lbIn.addEventListener('click', function(){ var c = center(); zoomAt(sc * 1.4, c[0], c[1]); });
+  lbOut.addEventListener('click', function(){ var c = center(); zoomAt(sc / 1.4, c[0], c[1]); });
+  lbReset.addEventListener('click', function(){ sc = 1; tx = 0; ty = 0; paint(); });
+  document.getElementById('lbClose').addEventListener('click', closeViewer);
+  document.getElementById('lbPrev').addEventListener('click', function(){ show(vIdx - 1); });
+  document.getElementById('lbNext').addEventListener('click', function(){ show(vIdx + 1); });
+
+  lbView.addEventListener('wheel', function(e){
+    e.preventDefault();
+    zoomAt(sc * Math.exp(-e.deltaY * 0.0015), e.clientX, e.clientY);
+  }, {passive:false});
+
+  lbView.addEventListener('pointerdown', function(e){
+    if(e.target.closest('.lb-nav')) return;
+    ptrs[e.pointerId] = {x:e.clientX, y:e.clientY};
+    try{ lbView.setPointerCapture(e.pointerId); }catch(_){}
+    var ids = Object.keys(ptrs);
+    if(ids.length === 2){
+      var a = ptrs[ids[0]], b = ptrs[ids[1]];
+      pinchStart = {d: Math.hypot(a.x - b.x, a.y - b.y), s: sc};
+      panStart = null; lbView.classList.add('pinching');
+    } else if(ids.length === 1){
+      panStart = {x:e.clientX, y:e.clientY, tx:tx, ty:ty, moved:false};
+    }
+  });
+  lbView.addEventListener('pointermove', function(e){
+    if(!ptrs[e.pointerId]) return;
+    ptrs[e.pointerId] = {x:e.clientX, y:e.clientY};
+    var ids = Object.keys(ptrs);
+    if(ids.length === 2 && pinchStart){
+      var a = ptrs[ids[0]], b = ptrs[ids[1]];
+      var d = Math.hypot(a.x - b.x, a.y - b.y);
+      zoomAt(pinchStart.s * d / pinchStart.d, (a.x + b.x) / 2, (a.y + b.y) / 2);
+    } else if(panStart && sc > 1.001){
+      var dx = e.clientX - panStart.x, dy = e.clientY - panStart.y;
+      if(Math.abs(dx) + Math.abs(dy) > 3){ panStart.moved = true; lbView.classList.add('panning'); }
+      tx = panStart.tx + dx; ty = panStart.ty + dy; paint();
+    } else if(panStart && (Math.abs(e.clientX - panStart.x) + Math.abs(e.clientY - panStart.y) > 3)){
+      panStart.moved = true;
+    }
+  });
+  function lbUp(e){
+    var wasMoved = panStart && panStart.moved;
+    delete ptrs[e.pointerId];
+    lbView.classList.remove('panning');
+    if(Object.keys(ptrs).length < 2){ pinchStart = null; lbView.classList.remove('pinching'); }
+    if(e.type === 'pointerup' && panStart && !wasMoved && Object.keys(ptrs).length === 0){
+      var now = Date.now();                     /* double click / double tap toggles zoom */
+      if(now - lastTap < 320){ zoomAt(sc > 1.05 ? 1 : 2.4, e.clientX, e.clientY); lastTap = 0; }
+      else lastTap = now;
+    }
+    if(Object.keys(ptrs).length === 0) panStart = null;
+  }
+  lbView.addEventListener('pointerup', lbUp);
+  lbView.addEventListener('pointercancel', lbUp);
+
+  document.addEventListener('keydown', function(e){
+    if(!lb.classList.contains('open')) return;
+    var k = e.key;
+    if(k === 'Escape'){ closeViewer(); }
+    else if(k === '+' || k === '='){ var c = center(); zoomAt(sc * 1.4, c[0], c[1]); }
+    else if(k === '-' || k === '_'){ var c2 = center(); zoomAt(sc / 1.4, c2[0], c2[1]); }
+    else if(k === '0'){ sc = 1; tx = 0; ty = 0; paint(); }
+    else if(k === 'ArrowRight'){ show(vIdx + 1); }
+    else if(k === 'ArrowLeft'){ show(vIdx - 1); }
+    else if(k === 'Tab'){                       /* keep focus inside the dialog */
+      var f = lb.querySelectorAll('button:not([disabled])');
+      if(!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if(e.shiftKey && document.activeElement === first){ last.focus(); e.preventDefault(); }
+      else if(!e.shiftKey && document.activeElement === last){ first.focus(); e.preventDefault(); }
+    } else return;
+    if(k !== 'Tab') e.preventDefault();
+  });
+  window.addEventListener('resize', function(){ if(lb.classList.contains('open')) paint(); });
+})();
+</script>
+</body>
+</html>
